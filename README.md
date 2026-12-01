@@ -28,3 +28,5 @@ Mac에서 GitHub CLI (`brew install gh`)와 Git을 준비하고 `gh auth login`�
 - https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview
 - https://arxiv.org/abs/2303.17651
 - https://arxiv.org/abs/2309.11495
+
+GitHub Pages deployment enabled.
