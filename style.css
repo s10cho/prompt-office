@@ -49,3 +49,17 @@ body:has(#library[open]){overflow:hidden}
 @media(max-width:1100px){main{width:calc(100% - 185px)}.campus,.scene-top,.room-strip{max-width:none}}
 @media(max-width:720px){main{width:100%;padding:16px 14px}.campus,.scene-top,.room-strip{max-width:none}.tools{flex-wrap:wrap}.search input{min-width:0}#library{width:calc(100vw - 20px);height:calc(100dvh - 24px);border-radius:18px}.panel-shell{padding:16px}.panel-content.reading{grid-template-columns:minmax(0,1fr)}.panel-content.reading .book-grid{display:none}#reader{padding:16px}#library .book-grid{grid-template-columns:repeat(2,minmax(0,1fr));padding-right:3px;gap:8px}#library .book{min-height:142px;padding:12px}#library .book b{font-size:15px}.panel-search{max-width:none}.panel-brand{font-size:9px}}
 @media(prefers-reduced-motion:reduce){#library[open],#library::backdrop{animation:none}}
+
+/* v1.2 — pixel-aligned architectural interaction, not rectangular boxes */
+#hotspots{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;display:block}
+#scene-shade{fill:#0c1623;opacity:0;pointer-events:none;transition:opacity .24s ease;stroke:none}
+.campus.has-room #scene-shade{opacity:.16}
+#hotspots .room-zone{position:static;display:inline;padding:0;border:0;border-radius:0;box-shadow:none;background:none;outline:none;fill:transparent;stroke:transparent;stroke-width:1;stroke-linejoin:round;vector-effect:non-scaling-stroke;pointer-events:fill;cursor:pointer;transition:fill .24s ease,stroke .24s ease,filter .24s ease;touch-action:manipulation}
+#hotspots .room-zone.highlight{fill:color-mix(in srgb,var(--room),transparent 88%);stroke:color-mix(in srgb,var(--room),#e7f6ff 65%);filter:drop-shadow(0 0 5px color-mix(in srgb,var(--room),transparent 55%))}
+#hotspots .room-zone:focus-visible{fill:color-mix(in srgb,var(--room),transparent 80%);stroke:#e9f4ff;stroke-width:2}
+#hotspots .room-zone:active{fill:color-mix(in srgb,var(--room),transparent 72%);stroke:#f1f8ff;stroke-width:1.5}
+#scene-hint{color:var(--hint-color,#a2afbe);transition:color .2s;text-align:right;min-width:0}
+#library{border-color:color-mix(in srgb,var(--panel-room,#9ab6f2),transparent 58%)}
+#library .panel-brand i{background:var(--panel-room,#9ab6f2);box-shadow:0 0 12px color-mix(in srgb,var(--panel-room,#9ab6f2),transparent 65%)}
+@keyframes glass-in{from{opacity:0;transform:translate(var(--enter-x,0px),var(--enter-y,10px)) scale(.985)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){#scene-shade,#hotspots .room-zone,#scene-hint{transition:none}}

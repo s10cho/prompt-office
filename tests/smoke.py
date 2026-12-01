@@ -14,9 +14,11 @@ with sync_playwright() as p:
  ctx=browser.new_context(viewport={'width':1440,'height':900},permissions=['clipboard-read','clipboard-write'])
  page=ctx.new_page(); errors=[];page.on('pageerror',lambda e: errors.append(str(e)))
  url=f'http://127.0.0.1:{server.server_port}/';page.goto(url);page.locator('.campus img').evaluate('(img) => img.decode()')
- assert page.locator('.hotspot').count()==6
+ assert page.locator('svg .room-zone').count()==6
+ assert page.locator('#hotspots').evaluate('(svg) => svg.viewBox.baseVal.width === 1519 && svg.viewBox.baseVal.height === 662')
+ assert page.locator('#hotspots').evaluate('''svg => { const p=svg.createSVGPoint();p.x=750;p.y=500;const q=p.matrixTransform(svg.getScreenCTM());return !document.elementFromPoint(q.x,q.y).classList.contains("room-zone") }''')
  for r in rooms:
-  page.get_by_role('button',name=r['name']+' 열기').click();page.wait_for_url('**/#'+r['id']);assert page.locator('#library').is_visible();assert page.locator('#home').is_visible();assert page.locator('.book').count()==10
+  zone=page.get_by_role('button',name=r['name']+' 열기');zone.hover();assert zone.evaluate('(p)=>p.classList.contains("highlight")');zone.click();page.wait_for_url('**/#'+r['id']);assert page.locator('#library').is_visible();assert page.locator('#home').is_visible();assert page.locator('.book').count()==10
   page.locator('#back').click();page.wait_for_url('**/#home')
  page.locator('#all').click();page.wait_for_url('**/#all');assert page.locator('.book').count()==60
  page.locator('#panel-search').fill('First Principles');page.wait_for_url('**/#search');assert page.locator('.book').count()==1
