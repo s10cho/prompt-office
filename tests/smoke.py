@@ -16,17 +16,17 @@ with sync_playwright() as p:
  url=f'http://127.0.0.1:{server.server_port}/';page.goto(url);page.locator('.campus img').evaluate('(img) => img.decode()')
  assert page.locator('.hotspot').count()==6
  for r in rooms:
-  page.get_by_role('button',name=r['name']+' 열기').click();page.wait_for_url('**/#'+r['id']);assert page.locator('.book').count()==10
+  page.get_by_role('button',name=r['name']+' 열기').click();page.wait_for_url('**/#'+r['id']);assert page.locator('#library').is_visible();assert page.locator('#home').is_visible();assert page.locator('.book').count()==10
   page.locator('#back').click();page.wait_for_url('**/#home')
  page.locator('#all').click();page.wait_for_url('**/#all');assert page.locator('.book').count()==60
- page.locator('#search').fill('First Principles');page.wait_for_url('**/#search');assert page.locator('.book').count()==1
+ page.locator('#panel-search').fill('First Principles');page.wait_for_url('**/#search');assert page.locator('.book').count()==1
  page.locator('.book').click();assert page.locator('#reader').is_visible();assert page.locator('#doc-title').inner_text()=='First Principles'
  page.locator('#copy').click();assert page.evaluate('navigator.clipboard.readText()')==rooms[0]['books'][0]['prompt']
- page.locator('#favorite').click();page.locator('#close').click();page.get_by_role('button',name='즐겨찾기',exact=True).click();page.wait_for_url('**/#favorites');assert page.locator('.book').count()==1
+ page.locator('#favorite').click();page.locator('#close').click();page.locator('#back').click();page.get_by_role('button',name='즐겨찾기',exact=True).click();page.wait_for_url('**/#favorites');assert page.locator('.book').count()==1
  page.reload();assert page.locator('.book').count()==1
  page.goto(url+'#book/engineering-01');assert page.locator('#reader').is_visible();assert page.locator('#doc-title').inner_text()=='Production-Ready'
- page.locator('#close').click();page.set_viewport_size({'width':390,'height':844});page.goto(url+'#home');assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+ page.locator('#close').click();page.locator('#back').click();page.set_viewport_size({'width':390,'height':844});page.goto(url+'#home');assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
  assert not errors,errors
  browser.close()
 server.shutdown()
-print('PASS: 6 rooms, 60 documents, navigation, search, copy, favorites, deep links, mobile width, no JS errors')
+print('PASS: 6 rooms, 60 documents, persistent campus overlay, navigation, search, copy, favorites, deep links, mobile width, no JS errors')
