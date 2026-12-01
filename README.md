@@ -13,7 +13,7 @@ AI Knowledge Campus: 넓은 복층 미니어처 오피스를 탐색하며 프롬
 
 ## 배포
 
-Mac에서 GitHub CLI (`brew install gh`)와 Git을 준비하고 `gh auth login`으로 개인 계정 `s10cho`에 로그인합니다. `bash deploy.sh`를 실행하면 공개 저장소를 생성하고 main을 푸시하고 Pages를 main/root로 설정합니다. 이미 파일이 있는 저장소에는 자동으로 덮어쓰지 않습니다.
+Mac에서 GitHub CLI (`brew install gh`)와 Git을 준비하고 `gh auth login`으로 개인 계정 `s10cho`에 로그인합니다. 이미 생성된 저장소를 `git clone https://github.com/s10cho/prompt-office.git`으로 복제한 뒤 `cd prompt-office && bash deploy.sh`를 실행하면 main을 푸시하고 Pages를 main/root로 설정합니다. 기존 작업을 강제로 덮어쓰지 않습니다. 또는 GitHub Settings → Pages → Deploy from a branch → main / (root) → Save를 선택하세요.
 
 예정 주소: https://s10cho.github.io/prompt-office/
 
