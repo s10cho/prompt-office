@@ -81,44 +81,53 @@ function navButton(label,route,room){const b=make('button','nav-btn',undefined);
 navButton('오피스 홈','home');navButton('전체 도서관','all');navButton('즐겨찾기','favorites');rooms.forEach(r=>{navButton(r.name,r.id,r);roomZone(r);const tile=make('button','room-tile');tile.style.setProperty('--room',r.color);tile.append(make('span','tile-num','ROOM '+r.num),make('b','',r.name),make('small','',r.en+' · '+r.books.length+'권'));tile.onclick=()=>go(r.id);linkRoomHover(tile,r);$('room-strip').append(tile)});
 
 const panel=$('library'),reader=$('reader'),panelInput=$('panel-search');let returnFocus=null;
+const desktop=matchMedia('(min-width: 721px)');
 function routeHash(){try{return decodeURIComponent(location.hash.slice(1)||'home')}catch{return 'home'}}
 function updateFavorite(){if(current)$('favorite').textContent=favorites.has(current.id)?'★ 즐겨찾기 해제':'☆ 즐겨찾기'}
 function render(){
  const hash=routeHash(),target=hash.startsWith('book/')?all.find(b=>b.id===hash.slice(5)):null;
  let next=target?(active!=='home'&&panel.open?active:target.room.id):hash;
+ if(target&&rooms.some(r=>r.id===next)&&next!==target.room.id)next=target.room.id;
  if(!rooms.some(r=>r.id===next)&&!['home','all','favorites','search','guide'].includes(next))next='home';
  active=next;const r=rooms.find(r=>r.id===active);
  selectRoom(r?.id||target?.room.id||null);panel.style.setProperty('--panel-room',r?.color||target?.room.color||'#9ab6f2');const point=zones[r?.id||target?.room.id]?.point;panel.style.setProperty('--enter-x',point?((point[0]/1519-.5)*32)+'px':'0px');panel.style.setProperty('--enter-y',point?((point[1]/662-.5)*24)+'px':'10px');
  $('home').hidden=false;
  document.querySelectorAll('.nav-btn').forEach(b=>{b.classList.toggle('active',b.dataset.route===active);b.setAttribute('aria-current',b.dataset.route===active?'page':'false')});
  if(active==='home'){
-  current=null;reader.hidden=true;document.querySelector('.panel-content').classList.remove('reading');
+  current=null;reader.hidden=true;$('reader-empty').hidden=true;document.querySelector('.panel-content').classList.remove('reading');
   if(panel.open)panel.close();return;
  }
- if(!panel.open){returnFocus=document.activeElement;panel.showModal()}
+ const opening=!panel.open;
+ if(opening){returnFocus=document.activeElement;panel.showModal()}
  let list=r?all.filter(b=>b.room.id===r.id):active==='favorites'?all.filter(b=>favorites.has(b.id)):all;
  const query=panelInput.value.trim().toLowerCase(),isSearch=active==='search';
  if(isSearch)list=list.filter(b=>[b.title,b.prompt,b.when,b.room.name,b.room.en].join(' ').toLowerCase().includes(query));
+ const selected=target&&list.some(b=>b.id===target.id)?target:(desktop.matches?list[0]||null:null);
+ const previous=current?.id;
+ $('list-count').textContent=String(list.length).padStart(2,'0');
  $('room-kicker').textContent=r?'ROOM '+r.num+' / '+r.en.toUpperCase():'KNOWLEDGE LIBRARY';
  $('room-title').textContent=r?r.name:({favorites:'즐겨찾기',search:'검색 결과',guide:'활용 가이드'}[active]||'전체 도서관');
  $('room-description').textContent=r?r.desc:active==='guide'?'프롬프트 부스터를 기존 요청에 2~4개만 조합하고, 완료 조건과 외부 검증을 정의하세요.':active==='favorites'?'이 브라우저에 저장된 문서':isSearch?'제목, 문장, 공간 이름으로 검색':'6개 공간의 프롬프트 지식';
  $('count').textContent=list.length+'권';
- const grid=$('book-grid');grid.replaceChildren();
+ const grid=$('book-grid'),oldScroll=grid.scrollTop,focusedBook=document.activeElement?.dataset?.book;grid.replaceChildren();
  if(!list.length)grid.append(make('p','','일치하는 문서가 없습니다.'));
  for(const b of list){
-  const btn=make('button','book');btn.dataset.book=b.id;btn.setAttribute('aria-pressed',String(target?.id===b.id));btn.style.setProperty('--room',b.room.color);
-  btn.append(make('small','',b.room.en.toUpperCase()+' · '+b.id.slice(-2)),make('b','',b.title),make('span','',b.prompt),make('span','open','문서 열기 →'));
-  btn.onclick=()=>openBook(b);grid.append(btn);
+  const btn=make('button','book');btn.dataset.book=b.id;btn.setAttribute('aria-pressed',String(selected?.id===b.id));btn.style.setProperty('--room',b.room.color);
+  btn.append(make('small','',b.room.en.toUpperCase()+' · '+b.id.slice(-2)),make('b','',b.title),make('span','open','›'));
+  btn.setAttribute('aria-label',b.title+' 문서 열기');btn.onclick=()=>openBook(b);grid.append(btn);
  }
- current=target||null;reader.hidden=!target;document.querySelector('.panel-content').classList.toggle('reading',Boolean(target));
- if(target){$('doc-room').textContent=target.room.name+' / '+target.id.slice(-2);$('doc-title').textContent=target.title;$('doc-prompt').textContent=target.prompt;$('doc-when').textContent=target.when;$('doc-example').textContent=target.example;$('doc-source').href=target.path;updateFavorite();reader.scrollTop=0}
+ grid.scrollTop=opening?0:oldScroll;
+ current=selected;reader.hidden=!selected;$('reader-empty').hidden=Boolean(selected)||!desktop.matches;
+ document.querySelector('.panel-content').classList.toggle('reading',Boolean(selected));
+ if(focusedBook&&desktop.matches){[...grid.children].find(x=>x.dataset.book===focusedBook)?.focus({preventScroll:true})}
+ if(selected){$('doc-room').textContent=selected.room.name+' / '+selected.id.slice(-2);$('doc-title').textContent=selected.title;$('doc-prompt').textContent=selected.prompt;$('doc-when').textContent=selected.when;$('doc-example').textContent=selected.example;$('doc-source').href=selected.path;updateFavorite();if(previous!==selected.id||opening)reader.scrollTop=0}
 }
-function openBook(b){go('book/'+b.id);$('close').focus({preventScroll:true})}
+function openBook(b){go('book/'+b.id);if(!desktop.matches)$('close').focus({preventScroll:true})}
 function closeBook(){const id=current?.id;go(active,true);const b=[...document.querySelectorAll('.book')].find(x=>x.dataset.book===id);(b||panelInput).focus({preventScroll:true})}
-function closePanel(){panelInput.value='';$('search').value='';go('home');if(returnFocus?.isConnected)returnFocus.focus({preventScroll:true})}
+function closePanel(){panelInput.value='';$('search').value='';go('home');if(returnFocus?.isConnected&&returnFocus!==document.body)returnFocus.focus({preventScroll:true});else document.querySelector('.nav-btn[data-route="home"]')?.focus({preventScroll:true})}
 function notify(message){$('toast').textContent=message;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),1800)}
-panel.addEventListener('cancel',e=>{e.preventDefault();if(current)closeBook();else closePanel()});
-panel.addEventListener('close',()=>{if(active!=='home')go('home',true)});
+panel.addEventListener('cancel',e=>{e.preventDefault();closePanel()});
+panel.addEventListener('close',()=>{if(!panel.open&&active!=='home')go('home',true)});
 panel.addEventListener('click',e=>{if(e.target===panel){const r=panel.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closePanel()}});
 $('back').onclick=closePanel;$('close').onclick=closeBook;
 $('copy').onclick=async()=>{if(!current)return;const prompt=current.prompt;try{await navigator.clipboard.writeText(prompt);notify('프롬프트가 복사되었습니다.')}catch{const t=make('textarea');t.value=prompt;reader.append(t);t.select();const ok=document.execCommand('copy');t.remove();notify(ok?'프롬프트가 복사되었습니다.':'복사 실패: 문장을 직접 선택해 주세요.')}};
@@ -127,5 +136,6 @@ panelInput.addEventListener('input',()=>{go(panelInput.value.trim()?'search':'al
 $('search').addEventListener('input',e=>{panelInput.value=e.target.value;go(panelInput.value.trim()?'search':'all');panelInput.focus()});
 $('all').onclick=()=>{panelInput.value='';go('all')};
 $('guide').onclick=()=>go('guide');$('favorites-link').onclick=()=>go('favorites');
-document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();if(!panel.open){go('all')}panelInput.focus()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&panel.open&&!e.isComposing){e.preventDefault();e.stopPropagation();closePanel();return}if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();if(!panel.open){go('all')}panelInput.focus()}},true);
+desktop.addEventListener('change',()=>{if(panel.open)render()});
 window.addEventListener('hashchange',render);window.addEventListener('popstate',render);render();
