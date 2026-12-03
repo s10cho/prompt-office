@@ -1,0 +1,46 @@
+name: Research source monitor
+on:
+  schedule:
+    - cron: '17 22 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: prompt-office-research
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Collect public research leads
+        run: python3 automation/collect.py --out "$RUNNER_TEMP/research.json"
+      - name: Upload research report
+        uses: actions/upload-artifact@v4
+        with:
+          name: research-report
+          path: ${{ runner.temp }}/research.json
+          retention-days: 30
+      - name: Publish report to isolated branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin research-reports >/dev/null; then
+            git fetch --depth=1 origin refs/heads/research-reports
+            git switch --detach FETCH_HEAD
+          else
+            git switch --orphan research-reports
+          fi
+          mkdir -p reports
+          cp "$RUNNER_TEMP/research.json" reports/latest.json
+          git add reports/latest.json
+          git commit -m "chore: update public research leads"
+          git push origin HEAD:refs/heads/research-reports
+      - name: Job summary
+        if: always()
+        run: echo "Public source discovery only; no AI evaluation or automatic publication of prompt documents." >> "$GITHUB_STEP_SUMMARY"
