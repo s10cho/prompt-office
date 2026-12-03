@@ -1,0 +1,56 @@
+[
+  {
+    "id": "thinking",
+    "name": "사고 전략실",
+    "en": "Thinking Studio",
+    "desc": "사고의 깊이 · 문제 구조화",
+    "color": "#5e9b79",
+    "light": "#e7eddf",
+    "num": "01"
+  },
+  {
+    "id": "research",
+    "name": "리서치 자료실",
+    "en": "Research Library",
+    "desc": "근거 · 사실 검증",
+    "color": "#b79c77",
+    "light": "#f0e6d5",
+    "num": "02"
+  },
+  {
+    "id": "quality",
+    "name": "품질 검증실",
+    "en": "Review Lab",
+    "desc": "완성도 · 평가 · 개선",
+    "color": "#729bb3",
+    "light": "#e0e8eb",
+    "num": "03"
+  },
+  {
+    "id": "engineering",
+    "name": "엔지니어링 랩",
+    "en": "Engineering Lab",
+    "desc": "개발 · 설계 · 운영",
+    "color": "#6b91d2",
+    "light": "#dbe7eb",
+    "num": "04"
+  },
+  {
+    "id": "business",
+    "name": "사업 전략실",
+    "en": "Strategy Room",
+    "desc": "시장 · 수익 · 의사결정",
+    "color": "#bd8667",
+    "light": "#f1e3d7",
+    "num": "05"
+  },
+  {
+    "id": "design",
+    "name": "디자인 스튜디오",
+    "en": "Design Studio",
+    "desc": "문서 · 시각화 · 전달",
+    "color": "#a48bc7",
+    "light": "#ece3ee",
+    "num": "06"
+  }
+]

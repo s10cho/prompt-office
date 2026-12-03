@@ -30,3 +30,10 @@ Mac에서 GitHub CLI (`brew install gh`)와 Git을 준비하고 `gh auth login`�
 - https://arxiv.org/abs/2309.11495
 
 GitHub Pages deployment enabled.
+
+## v1.5 운영 기능
+
+- 주간/야간 조명 테마(CSS), 몰입 모드, 중앙 도서관, 운영 공간 3개. 기존 승인 이미지와 공간 경계 유지.
+- 공방: 조사 요청문 복사, 프롬프트 조합, 브라우저 로컬 후보 작성. 검토 데스크: 출처 확인 표시, Markdown 내보내기 및 인증된 GitHub 편집 화면 연결. 자동 발행 아님.
+- 문서 원본은 `knowledge/<room>/*.md`. 신규 문서 작성 후 `python3 scripts/build-catalog.py`를 실행하고 Markdown과 생성된 두 카탈로그를 함께 커밋. `--check`로 정합성 확인. GitHub에서 문서를 직접 작성한 경우 카탈로그 생성 작업이 별도로 필요합니다.
+- 공개 웹에는 비밀키를 저장하지 않습니다. 자동화 관제실은 공개 Actions 기록과 `research-reports` 브랜치의 보고서를 읽습니다. 수집 결과는 자료 후보이며 프롬프트 효과의 실험 증거가 아닙니다.

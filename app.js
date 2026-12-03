@@ -77,7 +77,7 @@ function roomZone(r){
 }
 function linkRoomHover(el,r){if(!r)return;el.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch')hover(r.id)});el.addEventListener('pointerleave',()=>{if(hoverRoom===r.id)hover(null)});el.addEventListener('focus',()=>{if(el.matches(':focus-visible'))hover(r.id)});el.addEventListener('blur',()=>{if(hoverRoom===r.id)hover(null)})}
 function go(route,replace=false){const hash='#'+route;if(location.hash!==hash)history[replace?'replaceState':'pushState'](null,'',hash);render()}
-function navButton(label,route,room){const b=make('button','nav-btn',undefined);b.dataset.route=route;const d=make('i','dot');if(room)b.style.setProperty('--room',room.color);b.append(d,make('span','',label));if(room)b.append(make('span','','10'));b.onclick=()=>go(route);linkRoomHover(b,room);$('nav').append(b)}
+function navButton(label,route,room){const b=make('button','nav-btn',undefined);b.dataset.route=route;const d=make('i','dot');if(room)b.style.setProperty('--room',room.color);b.append(d,make('span','',label));if(room)b.append(make('span','',String(room.books.length)));b.onclick=()=>go(route);linkRoomHover(b,room);$('nav').append(b)}
 navButton('오피스 홈','home');navButton('전체 도서관','all');navButton('즐겨찾기','favorites');rooms.forEach(r=>{navButton(r.name,r.id,r);roomZone(r);const tile=make('button','room-tile');tile.style.setProperty('--room',r.color);tile.append(make('span','tile-num','ROOM '+r.num),make('b','',r.name),make('small','',r.en+' · '+r.books.length+'권'));tile.onclick=()=>go(r.id);linkRoomHover(tile,r);$('room-strip').append(tile)});
 
 const panel=$('library'),reader=$('reader'),panelInput=$('panel-search');let returnFocus=null;
@@ -138,4 +138,5 @@ $('all').onclick=()=>{panelInput.value='';go('all')};
 $('guide').onclick=()=>go('guide');$('favorites-link').onclick=()=>go('favorites');
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&panel.open&&!e.isComposing){e.preventDefault();e.stopPropagation();closePanel();return}if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();if(!panel.open){go('all')}panelInput.focus()}},true);
 desktop.addEventListener('change',()=>{if(panel.open)render()});
+$('total-docs').textContent=all.length;$('total-rooms').textContent=String(rooms.length).padStart(2,'0');$('central-hub').onclick=()=>go('all');
 window.addEventListener('hashchange',render);window.addEventListener('popstate',render);render();

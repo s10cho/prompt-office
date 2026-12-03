@@ -125,3 +125,16 @@ body:has(#library[open]){overflow:hidden}
  #reader #close{display:inline-block}
  #reader h2{font-size:25px}
 }
+
+/* v1.5 — ambient campus and flexible workspace */
+.campus img{transition:filter .65s ease}
+body[data-office-theme="night"]{background:radial-gradient(ellipse at 70% 0,#1c2a40,transparent 55%),#101822}
+body[data-office-theme="night"] .campus img{filter:brightness(.76) saturate(.78) contrast(1.07) hue-rotate(5deg)}
+body[data-office-theme="day"] .campus img{filter:brightness(1.04) saturate(.93)}
+.central-hub{position:absolute;left:36%;top:45%;width:28%;height:15%;border-radius:50%;border:0;background:transparent;display:grid;place-content:center;gap:3px;transition:background .2s,color .2s;z-index:1;color:transparent;text-shadow:none}
+.central-hub span{font-size:9px;letter-spacing:2px}.central-hub strong{font-size:12px}
+.central-hub:hover,.central-hub:focus-visible{background:#101c2a9c;color:#eaf2ff;outline:1px solid #eaf2ff66;outline-offset:0;backdrop-filter:blur(4px)}
+body.office-focus .sidebar{display:none}body.office-focus main{margin-inline:auto;width:100%;max-width:2050px}body.office-focus .campus,body.office-focus .scene-top,body.office-focus .room-strip{max-width:none}
+body.office-focus #focus-toggle{background:#d3e1ff;color:#17253a}
+#library .book-grid{min-height:0}
+@media(prefers-reduced-motion:reduce){.campus img,.central-hub{transition:none}}
