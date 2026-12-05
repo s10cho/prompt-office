@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-05T03:38:48.597792+00:00",
+  "type": "source-leads",
+  "items": [
+    {
+      "source": "anthropics/claude-code",
+      "title": "v2.1.337",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "published": "2026-12-04T19:25:32Z",
+      "kind": "release"
+    },
+    {
+      "source": "openai/codex",
+      "title": "0.174.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "published": "2026-12-04T02:05:06Z",
+      "kind": "release"
+    },
+    {
+      "source": "anthropics/claude-code",
+      "title": "v2.1.336",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "published": "2026-12-03T20:16:11Z",
+      "kind": "release"
+    },
+    {
+      "source": "arXiv",
+      "title": "Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations",
+      "url": "https://arxiv.org/abs/2612.06202v1",
+      "published": "2026-12-03T18:17:56Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests",
+      "url": "https://arxiv.org/abs/2612.06172v1",
+      "published": "2026-12-03T18:00:42Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "url": "https://arxiv.org/abs/2612.05675v1",
+      "published": "2026-12-03T13:26:12Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "url": "https://arxiv.org/abs/2612.05657v1",
+      "published": "2026-12-03T13:15:15Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Model-Dependent Input Perturbation for Softmax Regression: Per-Query Differential Privacy and Random In-Context Learning",
+      "url": "https://arxiv.org/abs/2612.05277v1",
+      "published": "2026-12-03T09:00:04Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Risk-Aware Decision-Making in LLM Agents: Evaluating Abstention, Verification, and Evidence Freshness",
+      "url": "https://arxiv.org/abs/2612.05236v1",
+      "published": "2026-12-03T08:30:26Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+      "url": "https://arxiv.org/abs/2612.04946v1",
+      "published": "2026-12-03T04:12:17Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation",
+      "url": "https://arxiv.org/abs/2612.04803v1",
+      "published": "2026-12-03T01:34:56Z",
+      "kind": "paper"
+    },
+    {
+      "source": "anthropics/claude-code",
+      "title": "v2.1.335",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "published": "2026-12-03T00:17:36Z",
+      "kind": "release"
+    },
+    {
+      "source": "arXiv",
+      "title": "Residual-Guided Model Selection for Terminal-Based Coding Agents",
+      "url": "https://arxiv.org/abs/2612.04727v1",
+      "published": "2026-12-02T23:03:26Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "dfArena: An Empirical Study of Coding Agent Behavior in DataFrame Programming",
+      "url": "https://arxiv.org/abs/2612.04701v1",
+      "published": "2026-12-02T22:37:27Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
+      "url": "https://arxiv.org/abs/2612.04688v1",
+      "published": "2026-12-02T22:15:50Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It",
+      "url": "https://arxiv.org/abs/2612.04613v1",
+      "published": "2026-12-02T20:43:31Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Where Self-Hosted Fine-Tuning Overtakes Frontier In-Context Learning: A Measured Crossover on a Bounded Classification Task",
+      "url": "https://arxiv.org/abs/2612.03778v1",
+      "published": "2026-12-02T13:01:03Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?",
+      "url": "https://arxiv.org/abs/2612.03381v1",
+      "published": "2026-12-02T08:19:27Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+      "url": "https://arxiv.org/abs/2612.03336v1",
+      "published": "2026-12-02T07:43:06Z",
+      "kind": "paper"
+    },
+    {
+      "source": "anthropics/claude-code",
+      "title": "v2.1.334",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "published": "2026-12-01T22:12:28Z",
+      "kind": "release"
+    },
+    {
+      "source": "anthropics/claude-code",
+      "title": "v2.1.333",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "published": "2026-11-30T22:30:49Z",
+      "kind": "release"
+    }
+  ],
+  "errors": [],
+  "note": "Source discovery only. No AI-generated prompts or effectiveness verification."
+}
