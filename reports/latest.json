@@ -1,14 +1,98 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T03:27:01.191137+00:00",
+  "generated_at": "2026-12-08T07:40:16.121132+00:00",
   "type": "source-leads",
   "items": [
+    {
+      "source": "anthropics/claude-code",
+      "title": "v2.1.339",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "published": "2026-12-07T21:23:46Z",
+      "kind": "release"
+    },
+    {
+      "source": "arXiv",
+      "title": "SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
+      "url": "https://arxiv.org/abs/2612.11350v1",
+      "published": "2026-12-07T15:54:42Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Tabular-Language Predictor: Empowering LLMs with Tabular In-Context Learning",
+      "url": "https://arxiv.org/abs/2612.11190v1",
+      "published": "2026-12-07T14:29:56Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "TAIL: Efficient Task-Specific Fine-Tuning Data Selection via Token-Level Attention-Guided In-Context Learning",
+      "url": "https://arxiv.org/abs/2612.11042v1",
+      "published": "2026-12-07T13:20:32Z",
+      "kind": "paper"
+    },
+    {
+      "source": "google-gemini/gemini-cli",
+      "title": "Release v0.72.1",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+      "published": "2026-12-07T09:17:40Z",
+      "kind": "release"
+    },
+    {
+      "source": "arXiv",
+      "title": "Lab-Games: Evaluating Experimental Discovery in Coding Agents with Exact Mechanism Ground Truth",
+      "url": "https://arxiv.org/abs/2612.09581v1",
+      "published": "2026-12-06T10:02:15Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "I Told You Not To: Coding Agents Break Owner Rules They Can Still See",
+      "url": "https://arxiv.org/abs/2612.09551v1",
+      "published": "2026-12-06T09:31:33Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Can Coding Agents Verify Their Own Diagnoses?",
+      "url": "https://arxiv.org/abs/2612.09483v1",
+      "published": "2026-12-06T07:46:32Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Specialize by Subtraction: Deployment-Specific Configuration of Coding Agents",
+      "url": "https://arxiv.org/abs/2612.08852v1",
+      "published": "2026-12-05T12:51:50Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents",
+      "url": "https://arxiv.org/abs/2612.08318v1",
+      "published": "2026-12-04T21:10:09Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
+      "url": "https://arxiv.org/abs/2612.08233v1",
+      "published": "2026-12-04T19:26:37Z",
+      "kind": "paper"
+    },
     {
       "source": "anthropics/claude-code",
       "title": "v2.1.337",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
       "published": "2026-12-04T19:25:32Z",
       "kind": "release"
+    },
+    {
+      "source": "arXiv",
+      "title": "Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents",
+      "url": "https://arxiv.org/abs/2612.07624v1",
+      "published": "2026-12-04T15:16:04Z",
+      "kind": "paper"
     },
     {
       "source": "arXiv",
@@ -53,62 +137,6 @@
       "kind": "paper"
     },
     {
-      "source": "arXiv",
-      "title": "Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations",
-      "url": "https://arxiv.org/abs/2612.06202v1",
-      "published": "2026-12-03T18:17:56Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests",
-      "url": "https://arxiv.org/abs/2612.06172v1",
-      "published": "2026-12-03T18:00:42Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
-      "url": "https://arxiv.org/abs/2612.05675v1",
-      "published": "2026-12-03T13:26:12Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
-      "url": "https://arxiv.org/abs/2612.05657v1",
-      "published": "2026-12-03T13:15:15Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Model-Dependent Input Perturbation for Softmax Regression: Per-Query Differential Privacy and Random In-Context Learning",
-      "url": "https://arxiv.org/abs/2612.05277v1",
-      "published": "2026-12-03T09:00:04Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Risk-Aware Decision-Making in LLM Agents: Evaluating Abstention, Verification, and Evidence Freshness",
-      "url": "https://arxiv.org/abs/2612.05236v1",
-      "published": "2026-12-03T08:30:26Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
-      "url": "https://arxiv.org/abs/2612.04946v1",
-      "published": "2026-12-03T04:12:17Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation",
-      "url": "https://arxiv.org/abs/2612.04803v1",
-      "published": "2026-12-03T01:34:56Z",
-      "kind": "paper"
-    },
-    {
       "source": "anthropics/claude-code",
       "title": "v2.1.335",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
@@ -116,31 +144,10 @@
       "kind": "release"
     },
     {
-      "source": "arXiv",
-      "title": "Residual-Guided Model Selection for Terminal-Based Coding Agents",
-      "url": "https://arxiv.org/abs/2612.04727v1",
-      "published": "2026-12-02T23:03:26Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "dfArena: An Empirical Study of Coding Agent Behavior in DataFrame Programming",
-      "url": "https://arxiv.org/abs/2612.04701v1",
-      "published": "2026-12-02T22:37:27Z",
-      "kind": "paper"
-    },
-    {
       "source": "anthropics/claude-code",
       "title": "v2.1.334",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
       "published": "2026-12-01T22:12:28Z",
-      "kind": "release"
-    },
-    {
-      "source": "anthropics/claude-code",
-      "title": "v2.1.333",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-      "published": "2026-11-30T22:30:49Z",
       "kind": "release"
     }
   ],
