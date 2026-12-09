@@ -1,8 +1,64 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T07:40:16.121132+00:00",
+  "generated_at": "2026-12-09T06:44:23.270683+00:00",
   "type": "source-leads",
   "items": [
+    {
+      "source": "openai/codex",
+      "title": "0.175.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "published": "2026-12-09T01:53:45Z",
+      "kind": "release"
+    },
+    {
+      "source": "google-gemini/gemini-cli",
+      "title": "Release v0.73.0",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+      "published": "2026-12-08T22:45:44Z",
+      "kind": "release"
+    },
+    {
+      "source": "anthropics/claude-code",
+      "title": "v2.1.340",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "published": "2026-12-08T22:05:51Z",
+      "kind": "release"
+    },
+    {
+      "source": "arXiv",
+      "title": "SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation",
+      "url": "https://arxiv.org/abs/2612.13254v1",
+      "published": "2026-12-08T14:17:54Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "LEAP: Label-Efficient Evidence-Augmented Prompting for Annotation-Scarce Large-Label-Space In-Context Learning",
+      "url": "https://arxiv.org/abs/2612.12709v1",
+      "published": "2026-12-08T08:17:02Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Adaptive Contextual Calibration for Demonstration Shortcuts in In-Context Learning",
+      "url": "https://arxiv.org/abs/2612.12704v1",
+      "published": "2026-12-08T08:13:14Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "From Prompt Engineering to Context Engineering: A Practical Guide for Contemporary AI Tools",
+      "url": "https://arxiv.org/abs/2612.12444v1",
+      "published": "2026-12-08T04:16:01Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Coding Agents (Don't) Adhere to Process Requirements",
+      "url": "https://arxiv.org/abs/2612.12229v1",
+      "published": "2026-12-08T00:07:03Z",
+      "kind": "paper"
+    },
     {
       "source": "anthropics/claude-code",
       "title": "v2.1.339",
@@ -32,11 +88,18 @@
       "kind": "paper"
     },
     {
-      "source": "google-gemini/gemini-cli",
-      "title": "Release v0.72.1",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
-      "published": "2026-12-07T09:17:40Z",
-      "kind": "release"
+      "source": "arXiv",
+      "title": "Trustworthiness of Coding Agents: A Software Development Lifecycle-Oriented Survey",
+      "url": "https://arxiv.org/abs/2612.11858v1",
+      "published": "2026-12-07T13:13:44Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent",
+      "url": "https://arxiv.org/abs/2612.11850v1",
+      "published": "2026-12-07T08:41:15Z",
+      "kind": "paper"
     },
     {
       "source": "arXiv",
@@ -48,7 +111,7 @@
     {
       "source": "arXiv",
       "title": "I Told You Not To: Coding Agents Break Owner Rules They Can Still See",
-      "url": "https://arxiv.org/abs/2612.09551v1",
+      "url": "https://arxiv.org/abs/2612.09551v2",
       "published": "2026-12-06T09:31:33Z",
       "kind": "paper"
     },
@@ -74,53 +137,11 @@
       "kind": "paper"
     },
     {
-      "source": "arXiv",
-      "title": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
-      "url": "https://arxiv.org/abs/2612.08233v1",
-      "published": "2026-12-04T19:26:37Z",
-      "kind": "paper"
-    },
-    {
       "source": "anthropics/claude-code",
       "title": "v2.1.337",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
       "published": "2026-12-04T19:25:32Z",
       "kind": "release"
-    },
-    {
-      "source": "arXiv",
-      "title": "Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents",
-      "url": "https://arxiv.org/abs/2612.07624v1",
-      "published": "2026-12-04T15:16:04Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Building an OWL 2 DL reasoner with coding agents: development method and system description",
-      "url": "https://arxiv.org/abs/2612.07506v1",
-      "published": "2026-12-04T13:55:36Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
-      "url": "https://arxiv.org/abs/2612.07455v1",
-      "published": "2026-12-04T13:23:52Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Evolutionary In-Context Learning for Classification with Large Language Models",
-      "url": "https://arxiv.org/abs/2612.07400v1",
-      "published": "2026-12-04T12:45:46Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent",
-      "url": "https://arxiv.org/abs/2612.06816v1",
-      "published": "2026-12-04T03:54:00Z",
-      "kind": "paper"
     },
     {
       "source": "anthropics/claude-code",
@@ -130,24 +151,10 @@
       "kind": "release"
     },
     {
-      "source": "arXiv",
-      "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
-      "url": "https://arxiv.org/abs/2612.06387v1",
-      "published": "2026-12-03T18:27:22Z",
-      "kind": "paper"
-    },
-    {
       "source": "anthropics/claude-code",
       "title": "v2.1.335",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
       "published": "2026-12-03T00:17:36Z",
-      "kind": "release"
-    },
-    {
-      "source": "anthropics/claude-code",
-      "title": "v2.1.334",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
-      "published": "2026-12-01T22:12:28Z",
       "kind": "release"
     }
   ],
