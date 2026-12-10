@@ -1,33 +1,47 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T06:44:23.270683+00:00",
+  "generated_at": "2026-12-10T10:23:04.895823+00:00",
   "type": "source-leads",
   "items": [
     {
-      "source": "openai/codex",
-      "title": "0.175.0",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
-      "published": "2026-12-09T01:53:45Z",
-      "kind": "release"
-    },
-    {
-      "source": "google-gemini/gemini-cli",
-      "title": "Release v0.73.0",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
-      "published": "2026-12-08T22:45:44Z",
-      "kind": "release"
-    },
-    {
-      "source": "anthropics/claude-code",
-      "title": "v2.1.340",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
-      "published": "2026-12-08T22:05:51Z",
-      "kind": "release"
+      "source": "arXiv",
+      "title": "Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode",
+      "url": "https://arxiv.org/abs/2612.15434v1",
+      "published": "2026-12-09T18:33:26Z",
+      "kind": "paper"
     },
     {
       "source": "arXiv",
-      "title": "SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation",
-      "url": "https://arxiv.org/abs/2612.13254v1",
+      "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+      "url": "https://arxiv.org/abs/2612.15395v1",
+      "published": "2026-12-09T18:06:25Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "GENIE: Letting Coding Agents Out of the Bottle for Hardware Design",
+      "url": "https://arxiv.org/abs/2612.15051v1",
+      "published": "2026-12-09T14:21:59Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Who Said That? Identity and Intent in Coding-Agent Handoffs",
+      "url": "https://arxiv.org/abs/2612.13980v1",
+      "published": "2026-12-08T21:08:55Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+      "url": "https://arxiv.org/abs/2612.13924v1",
+      "published": "2026-12-08T19:57:39Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+      "url": "https://arxiv.org/abs/2612.13254v2",
       "published": "2026-12-08T14:17:54Z",
       "kind": "paper"
     },
@@ -58,13 +72,6 @@
       "url": "https://arxiv.org/abs/2612.12229v1",
       "published": "2026-12-08T00:07:03Z",
       "kind": "paper"
-    },
-    {
-      "source": "anthropics/claude-code",
-      "title": "v2.1.339",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "published": "2026-12-07T21:23:46Z",
-      "kind": "release"
     },
     {
       "source": "arXiv",
@@ -100,64 +107,21 @@
       "url": "https://arxiv.org/abs/2612.11850v1",
       "published": "2026-12-07T08:41:15Z",
       "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Lab-Games: Evaluating Experimental Discovery in Coding Agents with Exact Mechanism Ground Truth",
-      "url": "https://arxiv.org/abs/2612.09581v1",
-      "published": "2026-12-06T10:02:15Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "I Told You Not To: Coding Agents Break Owner Rules They Can Still See",
-      "url": "https://arxiv.org/abs/2612.09551v2",
-      "published": "2026-12-06T09:31:33Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Can Coding Agents Verify Their Own Diagnoses?",
-      "url": "https://arxiv.org/abs/2612.09483v1",
-      "published": "2026-12-06T07:46:32Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Specialize by Subtraction: Deployment-Specific Configuration of Coding Agents",
-      "url": "https://arxiv.org/abs/2612.08852v1",
-      "published": "2026-12-05T12:51:50Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents",
-      "url": "https://arxiv.org/abs/2612.08318v1",
-      "published": "2026-12-04T21:10:09Z",
-      "kind": "paper"
-    },
-    {
-      "source": "anthropics/claude-code",
-      "title": "v2.1.337",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
-      "published": "2026-12-04T19:25:32Z",
-      "kind": "release"
-    },
-    {
-      "source": "anthropics/claude-code",
-      "title": "v2.1.336",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "published": "2026-12-03T20:16:11Z",
-      "kind": "release"
-    },
-    {
-      "source": "anthropics/claude-code",
-      "title": "v2.1.335",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-      "published": "2026-12-03T00:17:36Z",
-      "kind": "release"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "OpenAI Codex",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "source": "Claude Code",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "source": "Gemini CLI",
+      "error": "HTTP Error 403: rate limit exceeded"
+    }
+  ],
   "note": "Source discovery only. No AI-generated prompts or effectiveness verification."
 }
