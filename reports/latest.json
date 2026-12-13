@@ -1,8 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T11:51:17.481246+00:00",
+  "generated_at": "2026-12-13T09:40:11.069326+00:00",
   "type": "source-leads",
   "items": [
+    {
+      "source": "openai/codex",
+      "title": "0.177.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+      "published": "2026-12-12T21:59:07Z",
+      "kind": "release"
+    },
     {
       "source": "openai/codex",
       "title": "0.177.3",
@@ -25,53 +32,11 @@
       "kind": "release"
     },
     {
-      "source": "openai/codex",
-      "title": "0.176.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
-      "published": "2026-12-11T04:46:14Z",
-      "kind": "release"
-    },
-    {
-      "source": "openai/codex",
-      "title": "0.177.0",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
-      "published": "2026-12-11T00:32:06Z",
-      "kind": "release"
-    },
-    {
       "source": "anthropics/claude-code",
       "title": "v2.1.345",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "published": "2026-12-10T22:04:55Z",
       "kind": "release"
-    },
-    {
-      "source": "arXiv",
-      "title": "Can Coding Agents Build Search Engines?",
-      "url": "https://arxiv.org/abs/2612.16984v1",
-      "published": "2026-12-10T15:59:56Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
-      "url": "https://arxiv.org/abs/2612.16914v1",
-      "published": "2026-12-10T15:18:43Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "When the Gain Is in the Ruler: Criteria, Sampling, and Models: Quantifying Measurement Sensitivity in Post-Training and Agent Evaluation",
-      "url": "https://arxiv.org/abs/2612.16742v1",
-      "published": "2026-12-10T13:19:36Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning",
-      "url": "https://arxiv.org/abs/2612.15968v1",
-      "published": "2026-12-10T01:27:14Z",
-      "kind": "paper"
     },
     {
       "source": "anthropics/claude-code",
@@ -81,88 +46,11 @@
       "kind": "release"
     },
     {
-      "source": "arXiv",
-      "title": "Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode",
-      "url": "https://arxiv.org/abs/2612.15434v1",
-      "published": "2026-12-09T18:33:26Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
-      "url": "https://arxiv.org/abs/2612.15395v1",
-      "published": "2026-12-09T18:06:25Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "GENIE: Letting Coding Agents Out of the Bottle for Hardware Design",
-      "url": "https://arxiv.org/abs/2612.15051v1",
-      "published": "2026-12-09T14:21:59Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market",
-      "url": "https://arxiv.org/abs/2612.15607v1",
-      "published": "2026-12-09T02:21:38Z",
-      "kind": "paper"
-    },
-    {
       "source": "anthropics/claude-code",
       "title": "v2.1.340",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
       "published": "2026-12-08T22:05:51Z",
       "kind": "release"
-    },
-    {
-      "source": "arXiv",
-      "title": "Who Said That? Identity and Intent in Coding-Agent Handoffs",
-      "url": "https://arxiv.org/abs/2612.13980v1",
-      "published": "2026-12-08T21:08:55Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
-      "url": "https://arxiv.org/abs/2612.13924v1",
-      "published": "2026-12-08T19:57:39Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
-      "url": "https://arxiv.org/abs/2612.13254v2",
-      "published": "2026-12-08T14:17:54Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "LEAP: Label-Efficient Evidence-Augmented Prompting for Annotation-Scarce Large-Label-Space In-Context Learning",
-      "url": "https://arxiv.org/abs/2612.12709v1",
-      "published": "2026-12-08T08:17:02Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Adaptive Contextual Calibration for Demonstration Shortcuts in In-Context Learning",
-      "url": "https://arxiv.org/abs/2612.12704v2",
-      "published": "2026-12-08T08:13:14Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "From Prompt Engineering to Context Engineering: A Practical Guide for Contemporary AI Tools",
-      "url": "https://arxiv.org/abs/2612.12444v1",
-      "published": "2026-12-08T04:16:01Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Coding Agents (Don't) Adhere to Process Requirements",
-      "url": "https://arxiv.org/abs/2612.12229v1",
-      "published": "2026-12-08T00:07:03Z",
-      "kind": "paper"
     },
     {
       "source": "anthropics/claude-code",
@@ -172,6 +60,11 @@
       "kind": "release"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "arXiv",
+      "error": "The read operation timed out"
+    }
+  ],
   "note": "Source discovery only. No AI-generated prompts or effectiveness verification."
 }
