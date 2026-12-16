@@ -1,8 +1,43 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T16:01:12.931529+00:00",
+  "generated_at": "2026-12-16T09:49:57.662275+00:00",
   "type": "source-leads",
   "items": [
+    {
+      "source": "openai/codex",
+      "title": "0.178.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "published": "2026-12-15T22:13:51Z",
+      "kind": "release"
+    },
+    {
+      "source": "google-gemini/gemini-cli",
+      "title": "Release v0.74.0",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
+      "published": "2026-12-15T21:16:30Z",
+      "kind": "release"
+    },
+    {
+      "source": "anthropics/claude-code",
+      "title": "v2.1.348",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "published": "2026-12-15T20:07:02Z",
+      "kind": "release"
+    },
+    {
+      "source": "arXiv",
+      "title": "SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents",
+      "url": "https://arxiv.org/abs/2612.23840v1",
+      "published": "2026-12-15T06:28:19Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "How Programmers Express Emotions About Coding Agents: An Exploratory Analysis of Comments on Critical YouTube Videos",
+      "url": "https://arxiv.org/abs/2612.23300v1",
+      "published": "2026-12-14T20:43:18Z",
+      "kind": "paper"
+    },
     {
       "source": "anthropics/claude-code",
       "title": "v2.1.347",
@@ -11,11 +46,102 @@
       "kind": "release"
     },
     {
+      "source": "arXiv",
+      "title": "Prompt Optimization for Decision Models",
+      "url": "https://arxiv.org/abs/2612.23206v1",
+      "published": "2026-12-14T19:15:46Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists",
+      "url": "https://arxiv.org/abs/2612.22663v1",
+      "published": "2026-12-14T16:46:29Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling",
+      "url": "https://arxiv.org/abs/2612.22564v1",
+      "published": "2026-12-14T15:55:56Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
+      "url": "https://arxiv.org/abs/2612.22175v1",
+      "published": "2026-12-14T12:56:41Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+      "url": "https://arxiv.org/abs/2612.21946v1",
+      "published": "2026-12-14T10:40:25Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp",
+      "url": "https://arxiv.org/abs/2612.21445v1",
+      "published": "2026-12-14T04:01:34Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation",
+      "url": "https://arxiv.org/abs/2612.21036v1",
+      "published": "2026-12-13T18:21:00Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps",
+      "url": "https://arxiv.org/abs/2612.20489v1",
+      "published": "2026-12-13T06:55:41Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "InfraMaint: Can Coding Agents Maintain Low-Resource AI Infrastructure?",
+      "url": "https://arxiv.org/abs/2612.20437v1",
+      "published": "2026-12-13T05:15:05Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Self-Shot In-Context Learning for Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.20074v1",
+      "published": "2026-12-12T16:01:49Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Whose Rule Is It Anyway? Shared Labels Mix and Names Separate Source-Specific Rules in In-Context Learning",
+      "url": "https://arxiv.org/abs/2612.19762v1",
+      "published": "2026-12-12T08:39:40Z",
+      "kind": "paper"
+    },
+    {
       "source": "anthropics/claude-code",
       "title": "v2.1.346",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
       "published": "2026-12-11T19:54:56Z",
       "kind": "release"
+    },
+    {
+      "source": "arXiv",
+      "title": "SLA: Sample- and Layer-Adaptive Acceleration for Multimodal In-Context Learning Models",
+      "url": "https://arxiv.org/abs/2612.18674v1",
+      "published": "2026-12-11T15:20:56Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Beyond Outcome: Trajectory-Driven Prompt Optimization via Multi-Dimensional Rewards",
+      "url": "https://arxiv.org/abs/2612.18356v1",
+      "published": "2026-12-11T11:21:42Z",
+      "kind": "paper"
     },
     {
       "source": "anthropics/claude-code",
@@ -30,20 +156,8 @@
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
       "published": "2026-12-09T20:25:55Z",
       "kind": "release"
-    },
-    {
-      "source": "anthropics/claude-code",
-      "title": "v2.1.340",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
-      "published": "2026-12-08T22:05:51Z",
-      "kind": "release"
     }
   ],
-  "errors": [
-    {
-      "source": "arXiv",
-      "error": "The read operation timed out"
-    }
-  ],
+  "errors": [],
   "note": "Source discovery only. No AI-generated prompts or effectiveness verification."
 }
