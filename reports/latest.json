@@ -1,8 +1,29 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T09:49:57.662275+00:00",
+  "generated_at": "2026-12-17T02:21:37.760758+00:00",
   "type": "source-leads",
   "items": [
+    {
+      "source": "anthropics/claude-code",
+      "title": "v2.1.351",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+      "published": "2026-12-16T23:15:14Z",
+      "kind": "release"
+    },
+    {
+      "source": "anthropics/claude-code",
+      "title": "v2.1.350",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "published": "2026-12-16T19:45:09Z",
+      "kind": "release"
+    },
+    {
+      "source": "anthropics/claude-code",
+      "title": "v2.1.349",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "published": "2026-12-16T18:15:07Z",
+      "kind": "release"
+    },
     {
       "source": "openai/codex",
       "title": "0.178.0",
@@ -123,13 +144,6 @@
       "kind": "paper"
     },
     {
-      "source": "anthropics/claude-code",
-      "title": "v2.1.346",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-      "published": "2026-12-11T19:54:56Z",
-      "kind": "release"
-    },
-    {
       "source": "arXiv",
       "title": "SLA: Sample- and Layer-Adaptive Acceleration for Multimodal In-Context Learning Models",
       "url": "https://arxiv.org/abs/2612.18674v1",
@@ -142,20 +156,6 @@
       "url": "https://arxiv.org/abs/2612.18356v1",
       "published": "2026-12-11T11:21:42Z",
       "kind": "paper"
-    },
-    {
-      "source": "anthropics/claude-code",
-      "title": "v2.1.345",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-      "published": "2026-12-10T22:04:55Z",
-      "kind": "release"
-    },
-    {
-      "source": "anthropics/claude-code",
-      "title": "v2.1.341",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
-      "published": "2026-12-09T20:25:55Z",
-      "kind": "release"
     }
   ],
   "errors": [],
