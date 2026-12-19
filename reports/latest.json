@@ -1,8 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T01:28:54.072562+00:00",
+  "generated_at": "2026-12-19T01:15:23.267928+00:00",
   "type": "source-leads",
   "items": [
+    {
+      "source": "anthropics/claude-code",
+      "title": "v2.1.353",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "published": "2026-12-18T20:34:55Z",
+      "kind": "release"
+    },
     {
       "source": "openai/codex",
       "title": "0.179.0",
@@ -18,11 +25,46 @@
       "kind": "release"
     },
     {
+      "source": "arXiv",
+      "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+      "url": "https://arxiv.org/abs/2612.29360v1",
+      "published": "2026-12-17T18:41:32Z",
+      "kind": "paper"
+    },
+    {
       "source": "anthropics/claude-code",
       "title": "v2.1.352",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
       "published": "2026-12-17T18:35:15Z",
       "kind": "release"
+    },
+    {
+      "source": "arXiv",
+      "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents",
+      "url": "https://arxiv.org/abs/2612.29124v1",
+      "published": "2026-12-17T16:50:53Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
+      "url": "https://arxiv.org/abs/2612.28888v1",
+      "published": "2026-12-17T15:13:11Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements",
+      "url": "https://arxiv.org/abs/2612.28293v1",
+      "published": "2026-12-17T09:55:12Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability",
+      "url": "https://arxiv.org/abs/2612.27948v1",
+      "published": "2026-12-17T05:27:49Z",
+      "kind": "paper"
     },
     {
       "source": "anthropics/claude-code",
@@ -81,13 +123,6 @@
       "kind": "paper"
     },
     {
-      "source": "anthropics/claude-code",
-      "title": "v2.1.348",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
-      "published": "2026-12-15T20:07:02Z",
-      "kind": "release"
-    },
-    {
       "source": "arXiv",
       "title": "SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents",
       "url": "https://arxiv.org/abs/2612.23840v1",
@@ -120,41 +155,6 @@
       "title": "4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling",
       "url": "https://arxiv.org/abs/2612.22564v1",
       "published": "2026-12-14T15:55:56Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
-      "url": "https://arxiv.org/abs/2612.22175v1",
-      "published": "2026-12-14T12:56:41Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
-      "url": "https://arxiv.org/abs/2612.21946v1",
-      "published": "2026-12-14T10:40:25Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp",
-      "url": "https://arxiv.org/abs/2612.21445v1",
-      "published": "2026-12-14T04:01:34Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation",
-      "url": "https://arxiv.org/abs/2612.21036v1",
-      "published": "2026-12-13T18:21:00Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps",
-      "url": "https://arxiv.org/abs/2612.20489v1",
-      "published": "2026-12-13T06:55:41Z",
       "kind": "paper"
     }
   ],
