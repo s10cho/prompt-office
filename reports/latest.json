@@ -1,8 +1,78 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T01:14:20.455126+00:00",
+  "generated_at": "2026-12-22T03:19:28.298737+00:00",
   "type": "source-leads",
   "items": [
+    {
+      "source": "anthropics/claude-code",
+      "title": "v2.1.354",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "published": "2026-12-21T19:35:06Z",
+      "kind": "release"
+    },
+    {
+      "source": "arXiv",
+      "title": "Recovering Apple's Prompt-Engineering Layer: Architecture and Security Analysis of On-Device Foundation Models",
+      "url": "https://arxiv.org/abs/2612.32317v1",
+      "published": "2026-12-19T15:45:43Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Runtime Intervention for Reliable Coding Agents",
+      "url": "https://arxiv.org/abs/2612.32257v1",
+      "published": "2026-12-19T15:08:26Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation",
+      "url": "https://arxiv.org/abs/2612.31933v1",
+      "published": "2026-12-19T04:20:47Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "PICLAlign: Safety Alignment for Parametric In-Context Learning",
+      "url": "https://arxiv.org/abs/2612.31772v1",
+      "published": "2026-12-19T00:08:34Z",
+      "kind": "paper"
+    },
+    {
+      "source": "anthropics/claude-code",
+      "title": "v2.1.353",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "published": "2026-12-18T20:34:55Z",
+      "kind": "release"
+    },
+    {
+      "source": "arXiv",
+      "title": "Canaries in the Harness: Investigating Instruction Compliance in Coding Agents",
+      "url": "https://arxiv.org/abs/2612.30697v1",
+      "published": "2026-12-18T13:15:51Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents",
+      "url": "https://arxiv.org/abs/2612.30583v1",
+      "published": "2026-12-18T12:01:28Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks",
+      "url": "https://arxiv.org/abs/2612.30224v1",
+      "published": "2026-12-18T07:35:19Z",
+      "kind": "paper"
+    },
+    {
+      "source": "google-gemini/gemini-cli",
+      "title": "Release v0.74.1",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+      "published": "2026-12-17T20:49:21Z",
+      "kind": "release"
+    },
     {
       "source": "arXiv",
       "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
@@ -11,9 +81,16 @@
       "kind": "paper"
     },
     {
+      "source": "anthropics/claude-code",
+      "title": "v2.1.352",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "published": "2026-12-17T18:35:15Z",
+      "kind": "release"
+    },
+    {
       "source": "arXiv",
       "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents",
-      "url": "https://arxiv.org/abs/2612.29124v1",
+      "url": "https://arxiv.org/abs/2612.29124v2",
       "published": "2026-12-17T16:50:53Z",
       "kind": "paper"
     },
@@ -39,6 +116,20 @@
       "kind": "paper"
     },
     {
+      "source": "anthropics/claude-code",
+      "title": "v2.1.351",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+      "published": "2026-12-16T23:15:14Z",
+      "kind": "release"
+    },
+    {
+      "source": "anthropics/claude-code",
+      "title": "v2.1.350",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "published": "2026-12-16T19:45:09Z",
+      "kind": "release"
+    },
+    {
       "source": "arXiv",
       "title": "When Skill Libraries Help Coding Agents: Lessons for Practice",
       "url": "https://arxiv.org/abs/2612.26833v1",
@@ -58,70 +149,8 @@
       "url": "https://arxiv.org/abs/2612.26678v1",
       "published": "2026-12-16T14:40:02Z",
       "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
-      "url": "https://arxiv.org/abs/2612.26127v1",
-      "published": "2026-12-16T08:22:30Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?",
-      "url": "https://arxiv.org/abs/2612.25847v1",
-      "published": "2026-12-16T03:59:56Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents",
-      "url": "https://arxiv.org/abs/2612.23840v1",
-      "published": "2026-12-15T06:28:19Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "How Programmers Express Emotions About Coding Agents: An Exploratory Analysis of Comments on Critical YouTube Videos",
-      "url": "https://arxiv.org/abs/2612.23300v1",
-      "published": "2026-12-14T20:43:18Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Prompt Optimization for Decision Models",
-      "url": "https://arxiv.org/abs/2612.23206v1",
-      "published": "2026-12-14T19:15:46Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists",
-      "url": "https://arxiv.org/abs/2612.22663v1",
-      "published": "2026-12-14T16:46:29Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling",
-      "url": "https://arxiv.org/abs/2612.22564v1",
-      "published": "2026-12-14T15:55:56Z",
-      "kind": "paper"
     }
   ],
-  "errors": [
-    {
-      "source": "OpenAI Codex",
-      "error": "HTTP Error 403: rate limit exceeded"
-    },
-    {
-      "source": "Claude Code",
-      "error": "HTTP Error 403: rate limit exceeded"
-    },
-    {
-      "source": "Gemini CLI",
-      "error": "HTTP Error 403: rate limit exceeded"
-    }
-  ],
+  "errors": [],
   "note": "Source discovery only. No AI-generated prompts or effectiveness verification."
 }
