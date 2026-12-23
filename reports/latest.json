@@ -1,14 +1,126 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T03:19:28.298737+00:00",
+  "generated_at": "2026-12-23T02:16:12.968874+00:00",
   "type": "source-leads",
   "items": [
+    {
+      "source": "openai/codex",
+      "title": "0.180.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "published": "2026-12-23T01:47:07Z",
+      "kind": "release"
+    },
+    {
+      "source": "anthropics/claude-code",
+      "title": "v2.1.356",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "published": "2026-12-22T18:45:18Z",
+      "kind": "release"
+    },
+    {
+      "source": "anthropics/claude-code",
+      "title": "v2.1.355",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+      "published": "2026-12-22T05:55:45Z",
+      "kind": "release"
+    },
+    {
+      "source": "arXiv",
+      "title": "VE-Coder: Harnessing Coding Agents for Video Editing",
+      "url": "https://arxiv.org/abs/2612.36125v1",
+      "published": "2026-12-22T02:03:07Z",
+      "kind": "paper"
+    },
     {
       "source": "anthropics/claude-code",
       "title": "v2.1.354",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "published": "2026-12-21T19:35:06Z",
       "kind": "release"
+    },
+    {
+      "source": "arXiv",
+      "title": "Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers",
+      "url": "https://arxiv.org/abs/2612.35119v1",
+      "published": "2026-12-21T16:21:22Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Hybrid Semantic Structural Retrieval for In-Context Learning in LLM-Based Software Vulnerability Detection",
+      "url": "https://arxiv.org/abs/2612.34677v1",
+      "published": "2026-12-21T12:39:16Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents",
+      "url": "https://arxiv.org/abs/2612.34508v1",
+      "published": "2026-12-21T10:52:52Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+      "url": "https://arxiv.org/abs/2612.34255v1",
+      "published": "2026-12-21T08:11:29Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "GRACE-Bench: Can Coding Agents Make Game Systems Work Together?",
+      "url": "https://arxiv.org/abs/2612.34164v1",
+      "published": "2026-12-21T06:58:14Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information",
+      "url": "https://arxiv.org/abs/2612.34047v1",
+      "published": "2026-12-21T05:18:33Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Rollout Reuse and Allocation in Two-Stage LLM Agent Evaluation",
+      "url": "https://arxiv.org/abs/2612.33988v1",
+      "published": "2026-12-21T04:25:49Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+      "url": "https://arxiv.org/abs/2612.33947v1",
+      "published": "2026-12-21T03:51:21Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Diluted, Not Removed: How System Limits Slow Down AI Coding Agents",
+      "url": "https://arxiv.org/abs/2612.33685v1",
+      "published": "2026-12-20T21:45:40Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks",
+      "url": "https://arxiv.org/abs/2612.33372v1",
+      "published": "2026-12-20T15:13:28Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Same Stale Fact, Different Carrier: Where Outdated Repository Context Misleads Coding Agents",
+      "url": "https://arxiv.org/abs/2612.33355v1",
+      "published": "2026-12-20T14:58:56Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Same Code, Different Behavior: A Controlled Mutation Study of Code--Documentation Inconsistency in Coding Agents",
+      "url": "https://arxiv.org/abs/2612.33345v1",
+      "published": "2026-12-20T14:53:04Z",
+      "kind": "paper"
     },
     {
       "source": "arXiv",
@@ -25,46 +137,11 @@
       "kind": "paper"
     },
     {
-      "source": "arXiv",
-      "title": "The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation",
-      "url": "https://arxiv.org/abs/2612.31933v1",
-      "published": "2026-12-19T04:20:47Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "PICLAlign: Safety Alignment for Parametric In-Context Learning",
-      "url": "https://arxiv.org/abs/2612.31772v1",
-      "published": "2026-12-19T00:08:34Z",
-      "kind": "paper"
-    },
-    {
       "source": "anthropics/claude-code",
       "title": "v2.1.353",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
       "published": "2026-12-18T20:34:55Z",
       "kind": "release"
-    },
-    {
-      "source": "arXiv",
-      "title": "Canaries in the Harness: Investigating Instruction Compliance in Coding Agents",
-      "url": "https://arxiv.org/abs/2612.30697v1",
-      "published": "2026-12-18T13:15:51Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents",
-      "url": "https://arxiv.org/abs/2612.30583v1",
-      "published": "2026-12-18T12:01:28Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks",
-      "url": "https://arxiv.org/abs/2612.30224v1",
-      "published": "2026-12-18T07:35:19Z",
-      "kind": "paper"
     },
     {
       "source": "google-gemini/gemini-cli",
@@ -74,81 +151,11 @@
       "kind": "release"
     },
     {
-      "source": "arXiv",
-      "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
-      "url": "https://arxiv.org/abs/2612.29360v1",
-      "published": "2026-12-17T18:41:32Z",
-      "kind": "paper"
-    },
-    {
       "source": "anthropics/claude-code",
       "title": "v2.1.352",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
       "published": "2026-12-17T18:35:15Z",
       "kind": "release"
-    },
-    {
-      "source": "arXiv",
-      "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents",
-      "url": "https://arxiv.org/abs/2612.29124v2",
-      "published": "2026-12-17T16:50:53Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
-      "url": "https://arxiv.org/abs/2612.28888v1",
-      "published": "2026-12-17T15:13:11Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements",
-      "url": "https://arxiv.org/abs/2612.28293v1",
-      "published": "2026-12-17T09:55:12Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability",
-      "url": "https://arxiv.org/abs/2612.27948v1",
-      "published": "2026-12-17T05:27:49Z",
-      "kind": "paper"
-    },
-    {
-      "source": "anthropics/claude-code",
-      "title": "v2.1.351",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
-      "published": "2026-12-16T23:15:14Z",
-      "kind": "release"
-    },
-    {
-      "source": "anthropics/claude-code",
-      "title": "v2.1.350",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
-      "published": "2026-12-16T19:45:09Z",
-      "kind": "release"
-    },
-    {
-      "source": "arXiv",
-      "title": "When Skill Libraries Help Coding Agents: Lessons for Practice",
-      "url": "https://arxiv.org/abs/2612.26833v1",
-      "published": "2026-12-16T15:49:08Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Ask2Solve: Teaching Coding Agents to Ask in Multi-Turn Conversations",
-      "url": "https://arxiv.org/abs/2612.26814v1",
-      "published": "2026-12-16T15:37:50Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?",
-      "url": "https://arxiv.org/abs/2612.26678v1",
-      "published": "2026-12-16T14:40:02Z",
-      "kind": "paper"
     }
   ],
   "errors": [],
