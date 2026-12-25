@@ -1,20 +1,41 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T02:35:35.068744+00:00",
+  "generated_at": "2026-12-25T02:32:11.078618+00:00",
   "type": "source-leads",
   "items": [
+    {
+      "source": "anthropics/claude-code",
+      "title": "v2.1.358",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "published": "2026-12-24T03:55:01Z",
+      "kind": "release"
+    },
+    {
+      "source": "arXiv",
+      "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.39844v1",
+      "published": "2026-12-23T19:11:34Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+      "url": "https://arxiv.org/abs/2612.39703v1",
+      "published": "2026-12-23T18:36:21Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Coding Agents Can Write Code. Can They Delete It?",
+      "url": "https://arxiv.org/abs/2612.39207v1",
+      "published": "2026-12-23T14:33:02Z",
+      "kind": "paper"
+    },
     {
       "source": "anthropics/claude-code",
       "title": "v2.1.357",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
       "published": "2026-12-23T03:05:04Z",
-      "kind": "release"
-    },
-    {
-      "source": "openai/codex",
-      "title": "0.180.0",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
-      "published": "2026-12-23T01:47:07Z",
       "kind": "release"
     },
     {
@@ -25,11 +46,39 @@
       "kind": "release"
     },
     {
+      "source": "arXiv",
+      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+      "url": "https://arxiv.org/abs/2612.37651v1",
+      "published": "2026-12-22T18:21:19Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?",
+      "url": "https://arxiv.org/abs/2612.37611v1",
+      "published": "2026-12-22T18:06:18Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "ProMoA-VPO: Progressive Multi-Objective Alignment for Video Prompt Optimization",
+      "url": "https://arxiv.org/abs/2612.37096v1",
+      "published": "2026-12-22T13:58:00Z",
+      "kind": "paper"
+    },
+    {
       "source": "anthropics/claude-code",
       "title": "v2.1.355",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
       "published": "2026-12-22T05:55:45Z",
       "kind": "release"
+    },
+    {
+      "source": "arXiv",
+      "title": "VE-Coder: Harnessing Coding Agents for Video Editing",
+      "url": "https://arxiv.org/abs/2612.36125v1",
+      "published": "2026-12-22T02:03:07Z",
+      "kind": "paper"
     },
     {
       "source": "anthropics/claude-code",
@@ -39,11 +88,60 @@
       "kind": "release"
     },
     {
-      "source": "anthropics/claude-code",
-      "title": "v2.1.353",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
-      "published": "2026-12-18T20:34:55Z",
-      "kind": "release"
+      "source": "arXiv",
+      "title": "Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers",
+      "url": "https://arxiv.org/abs/2612.35119v1",
+      "published": "2026-12-21T16:21:22Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Hybrid Semantic Structural Retrieval for In-Context Learning in LLM-Based Software Vulnerability Detection",
+      "url": "https://arxiv.org/abs/2612.34677v1",
+      "published": "2026-12-21T12:39:16Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents",
+      "url": "https://arxiv.org/abs/2612.34508v1",
+      "published": "2026-12-21T10:52:52Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+      "url": "https://arxiv.org/abs/2612.34255v1",
+      "published": "2026-12-21T08:11:29Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "GRACE-Bench: Can Coding Agents Make Game Systems Work Together?",
+      "url": "https://arxiv.org/abs/2612.34164v1",
+      "published": "2026-12-21T06:58:14Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information",
+      "url": "https://arxiv.org/abs/2612.34047v1",
+      "published": "2026-12-21T05:18:33Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Rollout Reuse and Allocation in Two-Stage LLM Agent Evaluation",
+      "url": "https://arxiv.org/abs/2612.33988v1",
+      "published": "2026-12-21T04:25:49Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+      "url": "https://arxiv.org/abs/2612.33947v1",
+      "published": "2026-12-21T03:51:21Z",
+      "kind": "paper"
     },
     {
       "source": "google-gemini/gemini-cli",
@@ -53,11 +151,6 @@
       "kind": "release"
     }
   ],
-  "errors": [
-    {
-      "source": "arXiv",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "note": "Source discovery only. No AI-generated prompts or effectiveness verification."
 }
