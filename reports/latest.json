@@ -1,8 +1,50 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T02:32:11.078618+00:00",
+  "generated_at": "2026-12-26T02:18:47.342251+00:00",
   "type": "source-leads",
   "items": [
+    {
+      "source": "arXiv",
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "url": "https://arxiv.org/abs/2612.41406v1",
+      "published": "2026-12-24T18:43:14Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
+      "url": "https://arxiv.org/abs/2612.41320v1",
+      "published": "2026-12-24T17:46:25Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "url": "https://arxiv.org/abs/2612.41291v1",
+      "published": "2026-12-24T17:24:14Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
+      "url": "https://arxiv.org/abs/2612.41217v1",
+      "published": "2026-12-24T16:31:16Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents",
+      "url": "https://arxiv.org/abs/2612.41014v1",
+      "published": "2026-12-24T14:06:19Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists",
+      "url": "https://arxiv.org/abs/2612.40577v1",
+      "published": "2026-12-24T08:34:25Z",
+      "kind": "paper"
+    },
     {
       "source": "anthropics/claude-code",
       "title": "v2.1.358",
@@ -76,7 +118,7 @@
     {
       "source": "arXiv",
       "title": "VE-Coder: Harnessing Coding Agents for Video Editing",
-      "url": "https://arxiv.org/abs/2612.36125v1",
+      "url": "https://arxiv.org/abs/2612.36125v2",
       "published": "2026-12-22T02:03:07Z",
       "kind": "paper"
     },
@@ -99,48 +141,6 @@
       "title": "Hybrid Semantic Structural Retrieval for In-Context Learning in LLM-Based Software Vulnerability Detection",
       "url": "https://arxiv.org/abs/2612.34677v1",
       "published": "2026-12-21T12:39:16Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents",
-      "url": "https://arxiv.org/abs/2612.34508v1",
-      "published": "2026-12-21T10:52:52Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
-      "url": "https://arxiv.org/abs/2612.34255v1",
-      "published": "2026-12-21T08:11:29Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "GRACE-Bench: Can Coding Agents Make Game Systems Work Together?",
-      "url": "https://arxiv.org/abs/2612.34164v1",
-      "published": "2026-12-21T06:58:14Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information",
-      "url": "https://arxiv.org/abs/2612.34047v1",
-      "published": "2026-12-21T05:18:33Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Rollout Reuse and Allocation in Two-Stage LLM Agent Evaluation",
-      "url": "https://arxiv.org/abs/2612.33988v1",
-      "published": "2026-12-21T04:25:49Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
-      "url": "https://arxiv.org/abs/2612.33947v1",
-      "published": "2026-12-21T03:51:21Z",
       "kind": "paper"
     },
     {
