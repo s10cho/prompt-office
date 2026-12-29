@@ -1,8 +1,113 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T02:07:07.156550+00:00",
+  "generated_at": "2026-12-29T04:12:59.759835+00:00",
   "type": "source-leads",
   "items": [
+    {
+      "source": "arXiv",
+      "title": "Is It the Edit or the Rerun? Decomposing Recorded Repairs in Reflective Prompt Optimization",
+      "url": "https://arxiv.org/abs/2612.42874v1",
+      "published": "2026-12-26T15:12:54Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Teaching Coding Agents Engineering Judgment",
+      "url": "https://arxiv.org/abs/2612.42393v1",
+      "published": "2026-12-25T21:28:22Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Hy3DUniverse: Benchmarking Coding Agents for 3D Creation",
+      "url": "https://arxiv.org/abs/2612.42043v1",
+      "published": "2026-12-25T11:07:30Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Who Verifies the Agent? Agent Work Recorded as Human Inflates the Measured Effects of Coding-Agent Adoption",
+      "url": "https://arxiv.org/abs/2612.41889v1",
+      "published": "2026-12-25T07:39:35Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "StePO: Step-Controlled Structural Evolution and Causal Attribution for Task-Level Prompt Optimization",
+      "url": "https://arxiv.org/abs/2612.41747v1",
+      "published": "2026-12-25T04:21:03Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
+      "url": "https://arxiv.org/abs/2612.41716v1",
+      "published": "2026-12-25T03:34:39Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "AfterSWE: What Coding Agents Leave Behind",
+      "url": "https://arxiv.org/abs/2612.41689v1",
+      "published": "2026-12-25T03:04:31Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Intent Debt Paid, Cognitive Debt Remains: An Empirical Study of Developer Understanding and Intent Traceability in Pre-Coding Review for LLM Coding Agents",
+      "url": "https://arxiv.org/abs/2612.41683v1",
+      "published": "2026-12-25T03:01:05Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Security of Subagent Delegation in Coding Agents: Risk Depends on the Model and the Attack",
+      "url": "https://arxiv.org/abs/2612.41615v1",
+      "published": "2026-12-25T00:34:35Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "url": "https://arxiv.org/abs/2612.41406v1",
+      "published": "2026-12-24T18:43:14Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
+      "url": "https://arxiv.org/abs/2612.41320v1",
+      "published": "2026-12-24T17:46:25Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "url": "https://arxiv.org/abs/2612.41291v1",
+      "published": "2026-12-24T17:24:14Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
+      "url": "https://arxiv.org/abs/2612.41217v1",
+      "published": "2026-12-24T16:31:16Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents",
+      "url": "https://arxiv.org/abs/2612.41014v1",
+      "published": "2026-12-24T14:06:19Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists",
+      "url": "https://arxiv.org/abs/2612.40577v2",
+      "published": "2026-12-24T08:34:25Z",
+      "kind": "paper"
+    },
     {
       "source": "anthropics/claude-code",
       "title": "v2.1.358",
@@ -46,11 +151,6 @@
       "kind": "release"
     }
   ],
-  "errors": [
-    {
-      "source": "arXiv",
-      "error": "HTTP Error 429: Unknown Error"
-    }
-  ],
+  "errors": [],
   "note": "Source discovery only. No AI-generated prompts or effectiveness verification."
 }
