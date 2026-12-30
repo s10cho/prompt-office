@@ -1,8 +1,71 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T04:12:59.759835+00:00",
+  "generated_at": "2026-12-30T02:40:33.451852+00:00",
   "type": "source-leads",
   "items": [
+    {
+      "source": "arXiv",
+      "title": "AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement",
+      "url": "https://arxiv.org/abs/2612.45715v1",
+      "published": "2026-12-29T00:50:43Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "A Framework for Prompt Optimization and Translation Across Foundation Models",
+      "url": "https://arxiv.org/abs/2612.45639v1",
+      "published": "2026-12-28T22:50:54Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "GhostRepo: Benchmarking Repository Reconstruction from Coding-Agent Sessions",
+      "url": "https://arxiv.org/abs/2612.45632v1",
+      "published": "2026-12-28T22:35:11Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+      "url": "https://arxiv.org/abs/2612.45349v1",
+      "published": "2026-12-28T18:46:47Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
+      "url": "https://arxiv.org/abs/2612.44936v1",
+      "published": "2026-12-28T14:40:08Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "url": "https://arxiv.org/abs/2612.44359v1",
+      "published": "2026-12-28T06:59:09Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Predicting Individual Decision-Making Via In-Context Learning",
+      "url": "https://arxiv.org/abs/2612.44201v1",
+      "published": "2026-12-28T04:01:32Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Data Compression via Coding Agents",
+      "url": "https://arxiv.org/abs/2612.43157v1",
+      "published": "2026-12-27T03:20:27Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents",
+      "url": "https://arxiv.org/abs/2612.43021v1",
+      "published": "2026-12-26T20:16:44Z",
+      "kind": "paper"
+    },
     {
       "source": "arXiv",
       "title": "Is It the Edit or the Rerun? Decomposing Recorded Repairs in Reflective Prompt Optimization",
@@ -43,69 +106,6 @@
       "title": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
       "url": "https://arxiv.org/abs/2612.41716v1",
       "published": "2026-12-25T03:34:39Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "AfterSWE: What Coding Agents Leave Behind",
-      "url": "https://arxiv.org/abs/2612.41689v1",
-      "published": "2026-12-25T03:04:31Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Intent Debt Paid, Cognitive Debt Remains: An Empirical Study of Developer Understanding and Intent Traceability in Pre-Coding Review for LLM Coding Agents",
-      "url": "https://arxiv.org/abs/2612.41683v1",
-      "published": "2026-12-25T03:01:05Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Security of Subagent Delegation in Coding Agents: Risk Depends on the Model and the Attack",
-      "url": "https://arxiv.org/abs/2612.41615v1",
-      "published": "2026-12-25T00:34:35Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
-      "url": "https://arxiv.org/abs/2612.41406v1",
-      "published": "2026-12-24T18:43:14Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
-      "url": "https://arxiv.org/abs/2612.41320v1",
-      "published": "2026-12-24T17:46:25Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-      "url": "https://arxiv.org/abs/2612.41291v1",
-      "published": "2026-12-24T17:24:14Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
-      "url": "https://arxiv.org/abs/2612.41217v1",
-      "published": "2026-12-24T16:31:16Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents",
-      "url": "https://arxiv.org/abs/2612.41014v1",
-      "published": "2026-12-24T14:06:19Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists",
-      "url": "https://arxiv.org/abs/2612.40577v2",
-      "published": "2026-12-24T08:34:25Z",
       "kind": "paper"
     },
     {
