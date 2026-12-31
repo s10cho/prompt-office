@@ -1,8 +1,29 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T02:40:33.451852+00:00",
+  "generated_at": "2026-12-31T02:37:42.563570+00:00",
   "type": "source-leads",
   "items": [
+    {
+      "source": "arXiv",
+      "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
+      "url": "https://arxiv.org/abs/2612.46964v1",
+      "published": "2026-12-29T17:06:59Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
+      "url": "https://arxiv.org/abs/2612.46686v1",
+      "published": "2026-12-29T14:28:28Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "When Requirements Leave Choices Open: How Coding Agents Ask, Assume, and Implement",
+      "url": "https://arxiv.org/abs/2612.46079v1",
+      "published": "2026-12-29T07:04:18Z",
+      "kind": "paper"
+    },
     {
       "source": "arXiv",
       "title": "AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement",
@@ -41,7 +62,7 @@
     {
       "source": "arXiv",
       "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
-      "url": "https://arxiv.org/abs/2612.44359v1",
+      "url": "https://arxiv.org/abs/2612.44359v2",
       "published": "2026-12-28T06:59:09Z",
       "kind": "paper"
     },
@@ -50,6 +71,13 @@
       "title": "Predicting Individual Decision-Making Via In-Context Learning",
       "url": "https://arxiv.org/abs/2612.44201v1",
       "published": "2026-12-28T04:01:32Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?",
+      "url": "https://arxiv.org/abs/2612.47484v1",
+      "published": "2026-12-27T14:25:50Z",
       "kind": "paper"
     },
     {
@@ -78,34 +106,6 @@
       "title": "Teaching Coding Agents Engineering Judgment",
       "url": "https://arxiv.org/abs/2612.42393v1",
       "published": "2026-12-25T21:28:22Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Hy3DUniverse: Benchmarking Coding Agents for 3D Creation",
-      "url": "https://arxiv.org/abs/2612.42043v1",
-      "published": "2026-12-25T11:07:30Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Who Verifies the Agent? Agent Work Recorded as Human Inflates the Measured Effects of Coding-Agent Adoption",
-      "url": "https://arxiv.org/abs/2612.41889v1",
-      "published": "2026-12-25T07:39:35Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "StePO: Step-Controlled Structural Evolution and Causal Attribution for Task-Level Prompt Optimization",
-      "url": "https://arxiv.org/abs/2612.41747v1",
-      "published": "2026-12-25T04:21:03Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
-      "url": "https://arxiv.org/abs/2612.41716v1",
-      "published": "2026-12-25T03:34:39Z",
       "kind": "paper"
     },
     {
