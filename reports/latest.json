@@ -1,8 +1,43 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T02:37:42.563570+00:00",
+  "generated_at": "2027-01-01T02:42:41.871506+00:00",
   "type": "source-leads",
   "items": [
+    {
+      "source": "arXiv",
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "url": "https://arxiv.org/abs/2612.49295v1",
+      "published": "2026-12-30T20:05:51Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Framed or Unframed? What D-POAF Adds to AI Coding Agents: Context, Traceability and Governed Adaptation",
+      "url": "https://arxiv.org/abs/2612.49169v1",
+      "published": "2026-12-30T18:01:39Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation",
+      "url": "https://arxiv.org/abs/2612.48670v1",
+      "published": "2026-12-30T15:34:52Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Loop Connections: Improving In-Context Learning with Layer-Wise Memory",
+      "url": "https://arxiv.org/abs/2612.48093v1",
+      "published": "2026-12-30T09:34:52Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Beyond Model Selection: Collaborative Metacontrol for Cost-Efficient Coding Agents",
+      "url": "https://arxiv.org/abs/2612.47866v1",
+      "published": "2026-12-30T06:36:00Z",
+      "kind": "paper"
+    },
     {
       "source": "arXiv",
       "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
@@ -22,6 +57,13 @@
       "title": "When Requirements Leave Choices Open: How Coding Agents Ask, Assume, and Implement",
       "url": "https://arxiv.org/abs/2612.46079v1",
       "published": "2026-12-29T07:04:18Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "Context Inheritance: A Git-Native Architecture and Pre-registered Study of Repository Context for AI Coding Agents",
+      "url": "https://arxiv.org/abs/2612.49326v1",
+      "published": "2026-12-29T06:48:11Z",
       "kind": "paper"
     },
     {
@@ -67,48 +109,6 @@
       "kind": "paper"
     },
     {
-      "source": "arXiv",
-      "title": "Predicting Individual Decision-Making Via In-Context Learning",
-      "url": "https://arxiv.org/abs/2612.44201v1",
-      "published": "2026-12-28T04:01:32Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?",
-      "url": "https://arxiv.org/abs/2612.47484v1",
-      "published": "2026-12-27T14:25:50Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Data Compression via Coding Agents",
-      "url": "https://arxiv.org/abs/2612.43157v1",
-      "published": "2026-12-27T03:20:27Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents",
-      "url": "https://arxiv.org/abs/2612.43021v1",
-      "published": "2026-12-26T20:16:44Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Is It the Edit or the Rerun? Decomposing Recorded Repairs in Reflective Prompt Optimization",
-      "url": "https://arxiv.org/abs/2612.42874v1",
-      "published": "2026-12-26T15:12:54Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "Teaching Coding Agents Engineering Judgment",
-      "url": "https://arxiv.org/abs/2612.42393v1",
-      "published": "2026-12-25T21:28:22Z",
-      "kind": "paper"
-    },
-    {
       "source": "anthropics/claude-code",
       "title": "v2.1.358",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
@@ -141,13 +141,6 @@
       "title": "v2.1.354",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "published": "2026-12-21T19:35:06Z",
-      "kind": "release"
-    },
-    {
-      "source": "google-gemini/gemini-cli",
-      "title": "Release v0.74.1",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
-      "published": "2026-12-17T20:49:21Z",
       "kind": "release"
     }
   ],
