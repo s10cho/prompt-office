@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T02:42:41.871506+00:00",
+  "generated_at": "2027-01-02T02:40:48.847773+00:00",
   "type": "source-leads",
   "items": [
+    {
+      "source": "arXiv",
+      "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+      "url": "https://arxiv.org/abs/2612.51095v1",
+      "published": "2026-12-31T18:32:10Z",
+      "kind": "paper"
+    },
+    {
+      "source": "arXiv",
+      "title": "WebDevHorizon: Evaluating Coding Agents on Complete Web Feature Delivery",
+      "url": "https://arxiv.org/abs/2612.50184v1",
+      "published": "2026-12-31T10:18:30Z",
+      "kind": "paper"
+    },
     {
       "source": "arXiv",
       "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
@@ -92,20 +106,6 @@
       "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
       "url": "https://arxiv.org/abs/2612.45349v1",
       "published": "2026-12-28T18:46:47Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
-      "url": "https://arxiv.org/abs/2612.44936v1",
-      "published": "2026-12-28T14:40:08Z",
-      "kind": "paper"
-    },
-    {
-      "source": "arXiv",
-      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
-      "url": "https://arxiv.org/abs/2612.44359v2",
-      "published": "2026-12-28T06:59:09Z",
       "kind": "paper"
     },
     {
